@@ -1,0 +1,21 @@
+#menuhorizontal{
+    margin: 0; /*le damos un margen al id menuhorizontal*/
+    padding: 0;
+    list-style-type: none; /*con estp le quitamos los puntos que viene por defecto en la etiqueta ul de listas*/
+}
+#menuhorizontal a{
+    width: 100px; /*le damos un ancho de 100px al link*/
+    text-decoration: none; /*le quitamos el subrayado que viene por defecto*/
+    text-align: center; /*alineamos horizontalmente el texto dentro del link*/
+    color: #ff0000; /*le damos un color rojo al link*/
+    background-color: #f7f8e8; /*le damos un color de fondo al link*/
+    padding: 3px 5px; /*le damos un margin interior de 3px de alto y 5px de ancho*/
+    border-right: 1px solid blue; /*le damos un tamano de borde al lado derecho con un color azul*/ 
+    display: block; /*decimos que en esta seccion estara en bloques*/
+}
+#menuhorizontal li{
+    float: left; /*le decimos a la lista que se alinee hacia la izquierda*/
+}
+#menuhorizontal a:hover{
+    background-color: #336699; /*le damos un color de fondo al link cuando coloquemos el mouse encima del link*/
+}

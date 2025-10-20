@@ -1,0 +1,133 @@
+*{
+    margin: 0; /*le decimos que tendra un margin 0 para que no afecte en los estilos*/
+    padding: 0; /*le decimos que tendra un padding 0 para que no afecte en los estilos*/
+    box-shadow: none;
+}
+.content-nav{
+    width: 100%;
+    height: 10vh;
+    display: flex; /*decimos que el contenedoresta alineado horizontalmente*/
+    align-items: center; /*le decimos que el contenedor este alineado verticalmente*/
+    justify-content: start; /*le decimos que el contenedor este alineado horizontalmente*/
+    background-color: saddlebrown;
+}
+
+@media {
+    nav a{
+        background-color: coral; /*le decimos que tendra un color de fondo de color coral*/
+        border-radius: 5px; /*le decimos que tendra un border redondeado en los bordes de 5px */
+        padding: 5px;
+    }
+}
+.nav a{
+    text-decoration: none; /*le quitamos el texto decorativo que tiene por defecto*/
+    font-size: 1.2rem; /*le decimos que la letra tendra un tamaño de letra*/
+    color: black; /*le decimos que tendra un color negro*/
+    margin-left: 10px;
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /*le decimos que tendra un tipo de letra*/
+}
+
+.descrip{
+    position: relative;
+}
+.descrip img{
+    width: 100%; /*le decimos que la imagen tenga un ancho de 100% de la pantalla*/
+    height: 80vh;
+    margin-bottom: 30px;
+}
+.detalles{
+    position: absolute;
+    top: 0%;
+    width: 80%;
+    height: 50vh;
+}
+.detalles h1{
+    position: absolute;
+    font-size: 2.6rem; /*le decimos que la letra tendra un tamaño de letra*/
+    color: black; /*le decimos que tendra un color negro*/
+    top: 30%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+}
+.detalles p{
+    position: absolute;
+    color: black; /*le decimos que tendra un color negro*/
+    font-size: 1.3rem; /*le decimos que la letra tendra un tamaño de letra*/
+    top: 40%;
+    left: 38%;
+    transform: translate(-50%, 10%);
+}
+
+
+.content-main h2{
+    text-align: center; /*le decimos al texto que se alinee al centro*/
+    margin-top: 20px; /*le decimos que el parrafo tenga un margen hacia abajo con un tamaño de 20px*/
+    margin-bottom: 20px; /*le decimos que el parrafo tenga un margen hacia abajo con un tamaño de 20px*/
+    font-size: 1.8rem; /*le decimos que la letra tendra un tamaño de letra*/
+}
+
+.producto-general{
+}
+
+
+.productos{
+    display: flex; /*decimos que el contenedor productos esta alineado horizontalmente*/
+    justify-content: center; /*le decimos que se alinee en el centro horizontalmente*/
+    margin-left: 70px; /*le decimos que le agregue un margen de espaciado al lado izquierdo*/
+    margin-right: 70px; /*le decimos que le agregue un margen de espaciado al lado derecho*/
+    margin-bottom: 50px; /*le decimos que le agregue un margen de espaciado hacia abajo*/
+    gap: 20px; /*le decimos que halla una separacion entre productos*/
+}
+.prod{
+}
+.prod img{
+    width: 400px; /*le decimos que la imagen tenga un ancho de 400px*/
+    height: 400px; /*le decimos que la imagen tenga un alto de 400px*/
+
+}
+.prod1{
+    width: 60%;
+    display: flex; /*decimos que el contenedor productos esta alineado horizontalmente*/
+    gap: 50px; /*le decimos que halla una separacion entre productos*/
+}
+.prod-1 img{
+    width: 300px; /*le decimos que la imagen tenga un ancho de 300px*/
+    height: 300px; /*le decimos que la imagen tenga un alto de 300px*/
+}
+
+.prod-1 p{
+    margin-top: 20px; /*le decimos que el parrafo tenga un margen hacia abajo con un tamaño de 20px*/
+    margin-bottom: 20px; /*le decimos que el parrafo tenga un margen hacia abajo con un tamaño de 20px*/
+    text-align: center; /*le decimos que el texto se alinee en el centro*/
+}
+.prod-1 button{
+    width: 300px; /*le decimos al boton que tenga un ancho de 300px*/
+    height: 35px; /*le decimos al boton que tenga un alto de 35px*/
+    text-align: center; /*le decimos al texto que se alinee al centro*/
+    background-color: white; /*le decimos que tenga in color de fondo */
+    border: 2px solid darkgoldenrod; /*le decimos que tenga un borde de 2px de grosor con un color*/
+    cursor: pointer; /*le decimos que el boton se agregara un efecto al momento de que el mouser se coloque encima del boton*/
+}
+
+.content-main h3{
+    font-size: 1.8rem; /*le decimos que la letra tendra un tamaño de letra*/
+    text-align: center; /*le decimos al texto que se alinee al centro*/
+}
+
+
+
+.prod2{
+    display: flex; /*decimos que el contenedor productos esta alineado horizontalmente*/
+    justify-content: center; /*le decimos que se alinee en el centro horizontalmente*/
+    width: 100%; /*le decimos que tendra un ancho de 100% de la pantalla*/
+    height: auto; 
+    gap: 50px;
+}
+.prod-2{
+    
+}
+.prod-2 img{
+    width: 200px;
+    height: 300px;
+}

@@ -1,0 +1,23 @@
+#menu{
+    font-family: Arial; /*Tipo de letra*/
+}
+#menu p{
+    margin: 0px; /*con margin le damos un margen al id menu*/
+    padding: 0px; /*Con padding le damos un espaciado adentro del parrafo*/
+}
+#menu{
+    display: block; /*Con display: block hacemos que el contenido menu lo manejemos en bloques y no asi en filas por defecto*/
+    padding: 3px;
+    width: 160px;
+    background-color: #f7f8e8; /*Le damos un color de fondo*/
+    border-bottom: 1px solid #eeeeee; /*Le damos un tamaño de borde y un tipo de color a su contorno*/
+    text-align: center; /*Alineamos el texto horizontalmente*/
+}
+#menu a:link, #menu a:visited{
+    color: #ff0000;
+    text-decoration: none; /*le quitamos el subratado por defecto que viene*/
+}
+#menu:hover{
+    background-color: #336699; /*Le damos un color de fondo cuando el mouse pase por encima del objeto*/
+    color: #ffffff;
+}
